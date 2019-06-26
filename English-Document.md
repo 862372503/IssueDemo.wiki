@@ -1,3 +1,3 @@
 # English Document
 
-Aha begining。
+Aha begining.
