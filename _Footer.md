@@ -1,3 +1,2 @@
 
-***
 This is a footer page.
